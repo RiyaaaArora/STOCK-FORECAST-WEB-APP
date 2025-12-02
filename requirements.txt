@@ -1,0 +1,6 @@
+Flask
+pandas
+plotly
+statsmodels
+twelvedata
+scipy
